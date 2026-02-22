@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Haunted House Escape</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="startScreen">
+  <h1>Haunted House Escape</h1>
+  <input type="text" id="referralInput" placeholder="Enter Referral Code (Optional)">
+  <button onclick="startGame()">Start Game</button>
+</div>
+
+<div id="gameScreen" class="hidden">
+  <div id="roomName"></div>
+  <div id="items"></div>
+  <button onclick="moveRoom()">Move Room</button>
+  <button onclick="checkInventory()">Inventory</button>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
